@@ -2,7 +2,7 @@
 
 ## Purpose and scope
 
-Sentinel Operations is a portfolio prototype for analysing payment-reconciliation exceptions and routing them into a traceable human investigation workflow. It uses synthetic events and is not connected to Sportserve or any employer system.
+Reconciliation desk Operations is a portfolio prototype for analysing payment-reconciliation exceptions and routing them into a traceable human investigation workflow. It uses synthetic events and is not connected to Sportserve or any employer system.
 
 This case study explains the business problem, users, process, rules, requirements, acceptance criteria and evaluation approach represented by the current pilot. It distinguishes implemented behaviour from recommendations for a future enterprise deployment.
 
