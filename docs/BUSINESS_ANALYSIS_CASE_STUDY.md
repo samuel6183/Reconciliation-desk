@@ -1,4 +1,4 @@
-# Sentinel Operations: Business Analysis Case Study
+# Reconciliation desk Operations: Business Analysis Case Study
 
 ## Purpose and scope
 
