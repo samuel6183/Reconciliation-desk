@@ -1,5 +1,7 @@
 # Project Sentinel | Financial Operations & Risk Intelligence
 
+**Business analysis view:** [Payment Operations Business Analysis Case Study](docs/BUSINESS_ANALYSIS_CASE_STUDY.md) · [Operations manual](docs/OPERATIONS.md) · [Data-source setup](docs/DATA_SOURCES.md)
+
 ## Learning notebook and production pathway
 
 [Start here: context, theory, method selection and executed examples](notebooks/Project_Context_and_Methods.ipynb) · [Production readiness and release guide](docs/PRODUCTION_READINESS.md) · [Automated notebook checks](https://github.com/samuel6183/project-sentinel/actions/workflows/learning-notebook.yml)
@@ -10,15 +12,15 @@ Open the notebook in GitHub or run it in Jupyter from the repository root. For c
 
 ## Sentinel Operations — operational pilot (v0.4)
 
-Sentinel now has a separate, runnable investigation application that consolidates synthetic ledger, provider, support and employee adjustment events. It adds reconciliation signals, an authenticated risk queue, analyst/reviewer disposition, an audit trail and CSV export while retaining all original financial crime research.
+Sentinel has a separate, runnable investigation application that consolidates synthetic ledger, provider, support and employee adjustment events. It adds reconciliation signals, an authenticated risk queue, analyst/reviewer disposition, an audit trail and CSV export while retaining the original financial crime research.
 
 **[Launch the public interactive demonstration](https://sentinel-operations-demo.enchantingmixer.chatgpt.site)** — fictional data and session-local case workflow; no real financial records or server-side production access.
 
-Read-only Paystack and Zendesk sandbox snapshot adapters are now available. They are validated against mocked HTTP fixtures, not live test accounts. [Integration guide](docs/INTEGRATIONS.md).
+Read-only Paystack and Zendesk sandbox snapshot adapters are available. They are validated against mocked HTTP fixtures, not live test accounts. [Integration guide](docs/INTEGRATIONS.md).
 
 **Monitored ingestion:** the private inbox runner validates full snapshots, retries transient failures, skips identical acknowledged files and logs accepted/rejected server attempts. [Pipeline operations guide](docs/PIPELINE_OPERATIONS.md).
 
-**New private data ingestion:** upload CSV, Excel or structured PDF statements with column mapping and confirmation, or fetch new transactions from an authorized read-only PostgreSQL view. Run `python -m sentinel_ops --private` to keep test uploads separate from fictional data. [Data source setup and user manual](docs/DATA_SOURCES.md). PostgreSQL integration is designed for authorized normalized append-only test views; no employer database is connected.
+**Private data ingestion:** upload CSV, Excel or structured PDF statements with column mapping and confirmation, or fetch new transactions from an authorized read-only PostgreSQL view. Run `python -m sentinel_ops --private` to keep test uploads separate from fictional data. [Data source setup and user manual](docs/DATA_SOURCES.md). PostgreSQL integration is designed for authorized normalized append-only test views; no employer database is connected.
 
 **Run the local demo:**
 
@@ -35,12 +37,12 @@ Open http://127.0.0.1:8080 and sign in with a role-specific token printed in the
 
 **Explore:** [Research paper](RESEARCH_PAPER.md) · [Model comparison](research/experiment_history.md) · [Run locally](#explore-and-reproduce)
 
-
 **Independent simulation research · 31 distinct seeds · 3.1 million generated fictional attempts**
 
 [Read the research paper](RESEARCH_PAPER.md) · [Full manuscript](research/Project_Sentinel_Research_Paper.txt) · [Explore Python notebook](notebooks/sentinel_analysis.ipynb) · [Citation](CITATION.cff)
 
 ## Abstract
+
 A reproducible study of payment operations, reconciliation and cost-sensitive machine learning. Four sequential experiments compare Logistic Regression, Random Forest, XGBoost and Isolation Forest with chronological calibration, threshold selection and independent simulation replication.
 
 ## Key findings
